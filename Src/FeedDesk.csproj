@@ -81,21 +81,22 @@
 	</ItemGroup>
 	<ItemGroup>
 		<PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
-		<PackageReference Include="CommunityToolkit.WinUI.Animations" Version="8.3.260402-preview2" />
-		<PackageReference Include="CommunityToolkit.WinUI.Controls.Primitives" Version="8.3.260402-preview2" />
-		<PackageReference Include="CommunityToolkit.WinUI.Controls.Segmented" Version="8.3.260402-preview2" />
-		<PackageReference Include="CommunityToolkit.WinUI.Controls.SettingsControls" Version="8.3.260402-preview2" />
-		<PackageReference Include="CommunityToolkit.WinUI.Controls.Sizers" Version="8.3.260402-preview2" />
-		<PackageReference Include="CommunityToolkit.WinUI.Extensions" Version="8.3.260402-preview2" />
-		<PackageReference Include="CommunityToolkit.WinUI.Helpers" Version="8.3.260402-preview2" />
-		<PackageReference Include="CommunityToolkit.WinUI.Media" Version="8.3.260402-preview2" />
-		<PackageReference Include="CommunityToolkit.WinUI.Triggers" Version="8.3.260402-preview2" />
+		<PackageReference Include="CommunityToolkit.WinUI.Animations" Version="8.3.261203" />
+		<PackageReference Include="CommunityToolkit.WinUI.Controls.Primitives" Version="8.3.261203" />
+		<PackageReference Include="CommunityToolkit.WinUI.Controls.Segmented" Version="8.3.261203" />
+		<PackageReference Include="CommunityToolkit.WinUI.Controls.SettingsControls" Version="8.3.261203" />
+		<PackageReference Include="CommunityToolkit.WinUI.Controls.Sizers" Version="8.3.261203" />
+		<PackageReference Include="CommunityToolkit.WinUI.Extensions" Version="8.3.261203" />
+		<PackageReference Include="CommunityToolkit.WinUI.Helpers" Version="8.3.261203" />
+		<PackageReference Include="CommunityToolkit.WinUI.Media" Version="8.3.261203" />
+		<PackageReference Include="CommunityToolkit.WinUI.Triggers" Version="8.3.261203" />
 		<PackageReference Include="HtmlAgilityPack" Version="1.13.1" />
 		<PackageReference Include="Microsoft.Data.Sqlite" Version="11.0.0" />
 		<PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
 		<PackageReference Include="Microsoft.Extensions.Http" Version="11.0.0" />
 		<PackageReference Include="Microsoft.Windows.CsWinRT" Version="2.3.1" />
-		<PackageReference Include="Microsoft.Windows.SDK.BuildTools.MSIX" Version="1.7.261102100">
+		<PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.3231" />
+		<PackageReference Include="Microsoft.Windows.SDK.BuildTools.MSIX" Version="1.7.261201100">
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
